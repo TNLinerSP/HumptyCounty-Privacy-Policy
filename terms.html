@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>利用規約 | Humpty County</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2319BAC9'/%3E%3Cstop offset='1' stop-color='%232982F0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ccircle cx='50' cy='50' r='26' fill='%23ffffff' fill-opacity='.85'/%3E%3C/svg%3E">
+<style>
+    :root {
+        --teal: #19BAC9;
+        --blue: #2982F0;
+        --navy: #0E3A6B;
+        --ink: #1B2A38;
+        --subtext: #5F7185;
+        --line: rgba(14, 58, 107, 0.10);
+        --glass: rgba(255, 255, 255, 0.62);
+        --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: var(--ink);
+        line-height: 1.75;
+        background:
+            radial-gradient(900px 620px at 8% -12%, rgba(25, 186, 201, 0.38), transparent 60%),
+            radial-gradient(880px 640px at 104% -4%, rgba(41, 130, 240, 0.30), transparent 58%),
+            radial-gradient(760px 700px at 50% 112%, rgba(110, 224, 212, 0.34), transparent 62%),
+            #F2FAFC;
+        background-attachment: fixed;
+        min-height: 100vh;
+    }
+
+    .container { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+
+    header { text-align: center; margin-bottom: 26px; }
+
+    .app-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 20px;
+        margin: 0 auto 14px;
+        display: block;
+        object-fit: cover;
+        box-shadow:
+            0 14px 30px -14px rgba(14, 58, 107, 0.45),
+            0 0 0 1px rgba(255, 255, 255, 0.7);
+    }
+
+    .logo {
+        display: inline-block;
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        color: var(--navy);
+        padding: 0 6px;
+        position: relative;
+        margin-bottom: 16px;
+    }
+    .logo::after {
+        content: "";
+        position: absolute;
+        left: -2px; right: -2px; bottom: 2px;
+        height: 8px;
+        background: linear-gradient(90deg, rgba(25, 186, 201, 0.55), rgba(41, 130, 240, 0.45));
+        border-radius: 4px;
+        z-index: -1;
+    }
+
+    h1 {
+        font-size: 25px;
+        font-weight: 800;
+        margin-bottom: 8px;
+        background: linear-gradient(100deg, var(--navy), #1877C9 55%, var(--teal));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .subtitle { font-size: 13px; color: var(--subtext); margin-bottom: 14px; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .cross-link {
+        display: inline-block;
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--navy);
+        text-decoration: none;
+        padding: 7px 15px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.55);
+        backdrop-filter: blur(12px) saturate(160%);
+        -webkit-backdrop-filter: blur(12px) saturate(160%);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        box-shadow: 0 6px 16px -10px rgba(14, 58, 107, 0.5);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .cross-link:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 20px -10px rgba(14, 58, 107, 0.55);
+    }
+
+    .card {
+        position: relative;
+        background: var(--glass);
+        backdrop-filter: blur(26px) saturate(175%);
+        -webkit-backdrop-filter: blur(26px) saturate(175%);
+        border: 1px solid rgba(255, 255, 255, 0.75);
+        border-radius: var(--radius);
+        padding: 30px 24px;
+        margin: 28px 0 20px;
+        box-shadow:
+            0 24px 48px -28px rgba(14, 58, 107, 0.40),
+            inset 0 1px 0 rgba(255, 255, 255, 0.95);
+        overflow: hidden;
+    }
+    .card::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.95), transparent);
+    }
+
+    .section { margin-bottom: 28px; }
+    .section:last-child { margin-bottom: 0; }
+
+    h2 {
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 10px;
+        padding-bottom: 9px;
+        display: inline-block;
+        background: linear-gradient(90deg, var(--teal), var(--blue)) no-repeat left bottom / 100% 2px;
+    }
+
+    p { font-size: 14.5px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul { list-style: none; margin-bottom: 12px; }
+    ul:last-child { margin-bottom: 0; }
+    li { font-size: 14.5px; margin-bottom: 10px; padding-left: 22px; position: relative; }
+    li:last-child { margin-bottom: 0; }
+    li::before {
+        content: "";
+        position: absolute;
+        left: 2px; top: 10px;
+        width: 7px; height: 7px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--teal), var(--blue));
+        box-shadow: 0 0 0 3px rgba(25, 186, 201, 0.14);
+    }
+
+    strong { font-weight: 700; }
+    a { color: #1467B8; }
+
+    .contact-card {
+        background:
+            linear-gradient(135deg, rgba(25, 186, 201, 0.18), rgba(41, 130, 240, 0.14)),
+            rgba(255, 255, 255, 0.55);
+    }
+
+    .footer-note { text-align: center; margin-top: 34px; font-size: 12px; color: var(--subtext); }
+
+    @media (max-width: 600px) {
+        .container { padding: 30px 16px 52px; }
+        .card { padding: 24px 18px; border-radius: 16px; }
+        h1 { font-size: 21px; }
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="icon.png" alt="Humpty County" class="app-icon">
+            <div class="logo">Humpty County</div>
+            <h1>利用規約</h1>
+            <div class="subtitle">最終更新日: 2026年8月9日</div>
+
+            <div class="links">
+                <a href="index.html" class="cross-link">プライバシーポリシー</a>
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="section">
+                <p>この利用規約(以下「本規約」)は、TNLiner(以下「当方」)が提供するiOS用頒布カウンターアプリ「Humpty County」(以下「本アプリ」)の利用条件を定めるものです。ユーザーの皆様には、本規約に同意のうえ、本アプリをご利用いただきます。</p>
+            </div>
+
+            <div class="section">
+                <h2>1. 適用</h2>
+                <p>本規約は、本アプリの利用に関する当方とユーザーとの間のすべての関係に適用されます。</p>
+            </div>
+
+            <div class="section">
+                <h2>2. 利用許諾</h2>
+                <p>当方は、本規約を遵守することを条件として、ユーザーに対し、本アプリを利用する、譲渡不可・非独占的な権利を許諾します。同人誌即売会等における頒布のためのご利用は、これに含まれます。</p>
+            </div>
+
+            <div class="section">
+                <h2>3. 禁止事項</h2>
+                <p>ユーザーは、本アプリの利用にあたり、以下の行為を行ってはなりません。</p>
+                <ul>
+                    <li>法令または公序良俗に違反する行為</li>
+                    <li>本アプリのリバースエンジニアリング、逆コンパイル、逆アセンブル(法令で認められる場合を除く)</li>
+                    <li>本アプリの複製、改変、再配布、第三者への再許諾</li>
+                    <li>当方または第三者の知的財産権、プライバシー等の権利を侵害する行為</li>
+                    <li>その他、当方が不適切と判断する行為</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. 頒布の記録・金額の計算に関する免責</h2>
+                <p>本アプリが表示する頒布点数、売上金額、在庫数、釣り銭、経費、集計・分析の結果は、ユーザーが入力・操作した内容にもとづく計算結果であり、当方はその正確性を保証するものではありません。</p>
+                <p>当日の売上金・釣り銭・在庫の実際の管理、および確定申告等における金額の最終的な確認は、ユーザーご自身の責任において行ってください。本アプリの表示内容は、帳簿・会計・税務上の証憑に代わるものではありません。</p>
+                <p>本アプリの動作、表示内容、またはデータの消失により生じたいかなる損害についても、当方は一切の責任を負いません。頒布の記録は端末内にのみ保存されるため、端末の紛失・故障・初期化に備え、必要に応じてCSVの書き出し等によるバックアップをお願いいたします。</p>
+            </div>
+
+            <div class="section">
+                <h2>5. 売り子との同期機能について</h2>
+                <p>「売り子と同期」機能は、同じ場所にある端末どうしを直接つなぐものです。通信の可否は、端末の設定、電波の状況、会場の環境等に左右され、当方は接続の確立や維持を保証しません。</p>
+                <p>同期する相手の端末の選定、および同期によって共有される内容の管理は、ユーザーご自身の責任において行ってください。当方は、共有されたデータの内容や、同期に起因して生じたトラブルについて責任を負いません。</p>
+                <p>なお、同期が切れている間もカウンターは動作し、記録は端末内に保持されます。</p>
+            </div>
+
+            <div class="section">
+                <h2>6. アプリ内課金について</h2>
+                <p>本アプリの有料機能は、Appleの App内課金を通じた買い切り(非消費型)の形式でご提供します。価格および対象となる機能の詳細は、購入前の画面に表示される内容に従います。</p>
+                <p>購入した機能は、同じApple IDであれば「購入を復元」からご利用いただけます。</p>
+                <p>お支払い済みの料金は、Appleの返金ポリシーに従うものとし、法令に定めのある場合を除き、当方から直接返金することはできません。</p>
+            </div>
+
+            <div class="section">
+                <h2>7. 知的財産権</h2>
+                <p>本アプリに関する著作権、商標権その他の知的財産権は、当方または正当な権利を有する第三者に帰属します。ユーザーが本アプリに入力したイベント名・頒布物の名称等のデータについては、ユーザーに帰属します。</p>
+            </div>
+
+            <div class="section">
+                <h2>8. 保証の否認</h2>
+                <p>本アプリは「現状有姿」で提供され、当方は、本アプリが中断されないこと、エラーが生じないこと、特定の目的に適合すること等について、明示黙示を問わず一切保証しません。</p>
+            </div>
+
+            <div class="section">
+                <h2>9. 責任の制限</h2>
+                <p>当方は、本アプリの利用または利用不能によりユーザーに生じた損害について、当方の故意または重過失による場合を除き、一切の責任を負いません。</p>
+            </div>
+
+            <div class="section">
+                <h2>10. 規約の変更</h2>
+                <p>当方は、必要と判断した場合、ユーザーへの事前の通知なく本規約を変更できるものとします。変更後の規約は、本ページに掲載した時点から効力を生じます。</p>
+            </div>
+
+            <div class="section">
+                <h2>11. 準拠法・管轄裁判所</h2>
+                <p>本規約の解釈にあたっては日本法を準拠法とします。本アプリに関して当方とユーザーとの間に生じた紛争については、東京地方裁判所を第一審の専属的合意管轄裁判所とします。</p>
+            </div>
+
+            <div class="section">
+                <h2>12. お問い合わせ窓口</h2>
+                <p>本規約に関するお問い合わせは、下記の窓口までお願いいたします。</p>
+            </div>
+        </div>
+
+        <div class="card contact-card">
+            <ul style="margin-bottom:0">
+                <li><strong>開発者:</strong> TNLiner(代表 S.K.)</li>
+                <li><strong>Email:</strong> <a href="mailto:tnliner.support@gmail.com">tnliner.support@gmail.com</a></li>
+                <li><a href="https://forms.gle/gTVt2G22si1Qpsq76" target="_blank" rel="noopener">お問い合わせフォーム</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-note">Humpty County — TNLiner</div>
+    </div>
+</body>
+</html>
